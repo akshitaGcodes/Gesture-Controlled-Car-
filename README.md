@@ -23,7 +23,7 @@ TiltDrive is our first step. A sensor on the hand reads its tilt, and a four-whe
 |---|---|
 | ![Front view](docs/media/car-front.jpg) | ![Side view](docs/media/car-side.jpg) |
 
-[Watch the glove control video]
+Watch the glove control video
 (https://youtu.be/m_DAfd1HGZ4)
 
 ## How it works
