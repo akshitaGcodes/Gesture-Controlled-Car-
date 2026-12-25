@@ -18,13 +18,12 @@ TiltDrive is our first step. A sensor on the hand reads its tilt, and a four-whe
 - **Hazardous spaces:** driving a robot from a safer distance, within sight and radio range
 - **Learning robotics:** a low-cost platform for sensors, wireless links and motor control
 
-## See it - TO ADD 
+## See it
 | Front | Side |
 |---|---|
-| ![Front view](docs/media/car-front.jpg) | ![Side view](docs/media/car-side.jpg) |
+| ![Front view](Photos%20and%20Videos/car-front.jpeg) | ![Side view](Photos%20and%20Videos/car-side.jpeg) |
 
-Watch the glove control video
-(https://youtu.be/m_DAfd1HGZ4)
+Watch the glove control video: https://youtu.be/m_DAfd1HGZ
 
 ## How it works
 ```mermaid
@@ -76,14 +75,17 @@ Full pin tables: [docs/WIRING.md](docs/WIRING.md)
 4. Put that MAC into `receiverMac` in `firmware/esp32_glove` and flash it.
 5. With the wheels off the ground, hold the button, tilt and check the directions.
 
-## Repository layout too add 
+## Repository layout 
 ```
-firmware/
-  esp32_car/     current car code
-  esp32_glove/   current glove code
-  nrf24_car/     earlier Arduino Nano + NRF24L01 version
-  nrf24_glove/
-docs/            wiring, demo script, schematics, media
+├── Photos and Videos/   demo clips (Video1.mp4–Video5.mp4) and car photos
+├── hardware/            car/glove structure notes and circuit diagrams
+├── src/
+│   ├── receiver/          ESP32 car code + earlier NRF24 sketch (CodeWithNRF.ino)
+│   └── transmitter/       ESP32 glove code + earlier NRF24 sketch (CodeWithNRF.ino)
+├── Abstract.pdf
+├── Basic Architecture.txt
+├── LICENSE
+└── README.md
 ```
 
 ## Our journey
