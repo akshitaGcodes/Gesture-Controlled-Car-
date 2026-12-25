@@ -66,7 +66,7 @@ When a packet arrives, the car checks the ultrasonic sensor. If something is clo
 | Push button | 4 DC motors and wheels |
 | 9 V battery | HC-SR04 and battery pack |
 
-Full pin tables: [docs/WIRING.md](docs/WIRING.md)
+Full pin tables details are given in detail in the repo under the folder Hardware.
 
 ## Quick start
 1. Install the Arduino IDE, the **esp32** board package (3.3 or newer) and the **MPU6050** library by Electronic Cats.
